@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — Антон Бришута</title>
+  <style>
+    /* Общие стили */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #1e1e2e;
+      color: #ddd;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    h1, h2, h3 { font-weight: 600; }
+
+    /* Хедер */
+    header {
+      position: sticky;
+      top: 0;
+      background: #2a2a3c;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+      z-index: 1000;
+    }
+    header .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav a {
+      margin-left: 20px;
+      font-size: 16px;
+      color: #bbb;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #4da6ff; }
+
+    /* Секции */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    section h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #fff;
+    }
+
+    /* Обо мне */
+    #about p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      font-size: 18px;
+      color: #ccc;
+    }
+
+    /* Навыки */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .skill {
+      background: #2a2a3c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      text-align: center;
+      font-weight: 500;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .skill:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.7);
+    }
+
+    /* Проекты */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: #2a2a3c;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.7);
+    }
+    .project h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #4da6ff;
+    }
+    .project p { color: #ccc; }
+
+    /* Контакты */
+    .contacts {
+      text-align: center;
+    }
+    .contacts p { margin-bottom: 20px; }
+    .contacts a {
+      display: inline-block;
+      margin: 0 10px;
+      padding: 10px 20px;
+      border: 2px solid #4da6ff;
+      border-radius: 8px;
+      color: #4da6ff;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .contacts a:hover {
+      background: #4da6ff;
+      color: #fff;
+    }
+
+    /* Футер */
+    footer {
+      background: #111;
+      color: #777;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    /* Анимация появления */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 style="color:#4da6ff">Антон Бришута</h1>
+      <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about" class="fade-up">
+    <h2>👋 Привет!</h2>
+    <p>
+      Я начинающий разработчик с интересом к созданию современных веб-приложений
+      и автоматизации задач. Люблю структурировать проекты и создавать инструменты,
+      которые реально помогают людям.
+    </p>
+  </section>
+
+  <section id="skills" class="fade-up">
+    <h2>⚡ Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill">Python (Selenium, BeautifulSoup, Pandas, PyQt5)</div>
+      <div class="skill">JavaScript (Tampermonkey-скрипты)</div>
+      <div class="skill">Работа с Excel и GUI-приложениями</div>
+      <div class="skill">Парсинг сайтов и обработка данных</div>
+      <div class="skill">Автоматизация рабочих процессов</div>
+      <div class="skill">Создание простых анимаций и игр</div>
+      <div class="skill">Создание телеграмм ботов и настройка оплаты</div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-up">
+    <h2>🚀 Проекты</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Автоматический SMM- для Telegram</h3>
+        <p>Python-скрипт на базе Gemini API для парсинга RSS, генерации уникальных постов об IT-трендах и их публикации в Telegram.</p>
+      </div>
+      <div class="project">
+        <h3>Парсер для супермаркетов</h3>
+        <p>Собирает цены, скидки и наличие товаров в Excel, анализ данных и вывод актуальной информации по запросу.</p>
+      </div>
+      <div class="project">
+        <h3>Tampermonkey-скрипт для Mystat</h3>
+        <p>Оптимизирует интерфейс платформы и добавляет анимации, Также возможность настраивать интерфейс главного экрана и кастомитизации.</p>
+      </div>
+      <div class="project">
+        <h3>Сканер дубликатов изображений</h3>
+        <p>Поиск совпадений через Google Images (MVP для Windows), обработка фото.</p>
+      </div>
+    </div>
+  </section>
+
+<section id="contacts" class="fade-up">
+  <h2>📬 Контакты</h2>
+  <div class="contacts">
+    <p>Свяжитесь со мной для сотрудничества:</p>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anto.brishuto@gmail.com&su=Сотрудничество&body=Здравствуйте, Антон!" target="_blank">Email</a>
+    <a href="https://github.com/Ant0m627" target="_blank">GitHub</a>
+    <a href="https://t.me/neksis9" target="_blank">Telegram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="contacts">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=anto.brishuto@gmail.com&su=Сотрудничество&body=Здравствуйте, Антон!" target="_blank">📧 Почта</a>
+    <a href="https://github.com/Ant0m627" target="_blank">🐙 GitHub</a>
+    <a href="https://t.me/neksis9" target="_blank">✈️ Telegram</a>
+  </div>
+  <p>© <span id="year"></span> Антон Бришута. Все права защищены.</p>
+</footer>
+
+<script>
+  // Автообновление года в футере
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+<script>
+  // Автообновление года в футере
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+
+  <script>
+    // Анимация появления блоков при скролле
+    const fadeElems = document.querySelectorAll('.fade-up');
+    function checkFade() {
+      fadeElems.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('show');
+        }
+      });
+    }
+    window.addEventListener('scroll', checkFade);
+    window.addEventListener('load', checkFade);
+
+    // Автоматическая вставка года
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
